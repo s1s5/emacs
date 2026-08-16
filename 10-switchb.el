@@ -28,7 +28,7 @@
 (add-hook 'ido-setup-hook 'ido-define-keys)
 (setq ido-default-buffer-method 'display)
 
-(setq my-unignored-buffers '("*shell*"))
+(setq my-unignored-buffers '("*shell*" "*vterm*" "*scratch*"))
 (defun my-ido-ignore-func (name)
   (and
    (or (string-match "^magit-\*" name)
