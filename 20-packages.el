@@ -17,7 +17,7 @@
     web-mode
     shell-maker
     agent-shell
-    vterm
+    ; vterm
     ))
 
 (let ((not-installed (loop for x in installing-package-list
